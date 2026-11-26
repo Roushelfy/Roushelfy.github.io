@@ -1,0 +1,33 @@
+---
+layout: compress
+---
+{% include base_path %}
+<!doctype html>
+<html lang="{{ site.locale | slice: 0,2 }}" class="no-js home-document">
+  <head>
+    {% include head.html %}
+    {% include head/custom.html %}
+    <meta name="color-scheme" content="light dark">
+    <link rel="stylesheet" href="{{ '/assets/css/homepage.css' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M%S' }}">
+  </head>
+  <body class="home-page">
+    <a class="home-skip" href="#main">Skip to content</a>
+    <header class="home-header">
+      <div class="home-shell home-header-inner">
+        <a class="home-wordmark" href="{{ '/' | relative_url }}">Zhaofeng Luo</a>
+        <nav class="home-nav" aria-label="Main navigation">
+          <a href="#research" data-scroll>Research</a>
+          <a href="{{ '/publications/' | relative_url }}">Publications</a>
+          <a href="{{ '/cv/' | relative_url }}">CV</a>
+          <a href="{{ '/awards/' | relative_url }}">Awards</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main" class="home-shell"><div id="research-home">{{ content }}</div></main>
+    <footer class="home-footer home-shell">
+      <div class="home-footer-main"><span>Pittsburgh, PA</span><a href="mailto:zhaofen2@andrew.cmu.edu">zhaofen2@andrew.cmu.edu</a></div>
+      <div class="home-footer-meta"><span>&copy; {{ site.time | date: '%Y' }} Zhaofeng Luo</span><span><a href="{{ '/portfolio/' | relative_url }}">All projects</a> &middot; <a href="{{ '/sitemap/' | relative_url }}">Sitemap</a> &middot; <a href="https://jekyllrb.com/" rel="nofollow">Jekyll</a> / <a href="https://github.com/academicpages/academicpages.github.io">AcademicPages</a></span></div>
+    </footer>
+    {% include scripts.html %}
+  </body>
+</html>
