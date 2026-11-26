@@ -4,12 +4,17 @@ collection: publications
 permalink: /publications/2025-12-13-Barrier-Free
 date: 2025-12-13
 publication_year: 2026
-venue: "ACM Transactions on Graphics (SIGGRAPH 2026 Journal Track)"
+venue: "ACM Transactions on Graphics (presented at SIGGRAPH 2026)"
+recognition: "2026 Langtangen Prize"
 paperurl: "https://arxiv.org/abs/2512.12151"
 ---
-Juntian Zheng, Zhaofeng Luo, Minchen Li
+Juntian Zheng, **Zhaofeng Luo**, Minchen Li
 
-**Accepted to the SIGGRAPH 2026 journal track (ACM Transactions on Graphics).**
+**ACM Transactions on Graphics, 2026; presented at SIGGRAPH 2026.**
+
+**2026 Langtangen Prize — co-recipient**, with Juntian Zheng and Minchen Li. [Award announcement](https://na-digest.coecis.cornell.edu/na-digest-html/26/v26n45.html)
+
+**My contributions:** Method testing and performance optimization.
 
 We present an optimization approach for simulating elastic objects without physical penetration. Our method addresses efficiency challenges in existing methods by eliminating logarithmic barrier functions that cause poorly conditioned mathematical systems and resolving "time-of-impact locking" that slows collision detection in complex scenes.
 

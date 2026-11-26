@@ -1,12 +1,12 @@
 ---
-title: "An Overlapping Schwarz Space-Time Refinement Framework for Material Point Method"
-excerpt: "A modular MPM framework for overlapping coarse and fine subdomains with local refinement in both space and time. Preprint, 2026."
+title: "An overlapping Schwarz space-time refinement framework for multi-resolution material point method"
+excerpt: "A modular MPM framework for overlapping coarse and fine subdomains with local refinement in both space and time. Published in Computational Mechanics, 2026."
 collection: portfolio
 permalink: /portfolio/schwarz-mpm/
 display_order: 4
 ---
 
-**arXiv preprint, 2026.** [Paper](https://arxiv.org/abs/2605.09097)
+**Computational Mechanics, 2026.** Published November 11, 2026. [Published paper](https://doi.org/10.1007/s00466-026-02884-6)
 
 ### Authors
 
@@ -22,6 +22,6 @@ An overlapping Schwarz iteration couples standard MPM discretizations through ma
 
 ### Evaluation
 
-Numerical examples include a gravity-driven cantilever beam, Hertzian contact, and an elastic inclusion. In the inclusion benchmark, the framework reduces computational cost by **up to 9.15×** relative to a single-domain fine simulation, with comparable or slightly lower error at the finest tested resolutions.
+Numerical examples include a gravity-driven cantilever beam, Hertzian contact, and an elastic inclusion. In the inclusion benchmark at the finest tested resolution, the framework achieves **4.3–9.1× speedups over uniform fine-grid MPM** with comparable center-strip stress error.
 
-[Paper](https://arxiv.org/abs/2605.09097) · [Publication record]({{ '/publications/schwarz-mpm/' | relative_url }})
+[Published paper](https://doi.org/10.1007/s00466-026-02884-6) · [arXiv version](https://arxiv.org/abs/2605.09097) · [Publication record]({{ '/publications/schwarz-mpm/' | relative_url }})

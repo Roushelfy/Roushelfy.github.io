@@ -36,6 +36,16 @@ layout: default
         
         {% if page.collection == 'teaching' %}
           <p> {{ page.type }}, <i>{{ page.venue }}</i>, {{ page.date | default: "1900-01-01" | date: "%Y" }} </p>
+        {% elsif page.collection == 'publications' %}
+          {% assign publication_year = page.date | date: "%Y" %}
+          {% assign publication_year = page.publication_year | default: publication_year %}
+          {% if page.publication_status %}
+          <p><i>{{ page.publication_status }}</i>, {{ publication_year }}</p>
+          {% elsif page.resource %}
+          <p><i>{{ page.venue }}</i></p>
+          {% else %}
+          <p>Published in <i>{{ page.venue }}</i>, {{ publication_year }}</p>
+          {% endif %}
         {% elsif page.venue and page.date %}
           <p>Published in <i>{{ page.venue }}</i>, {{ page.date | default: "1900-01-01" | date: "%Y" }} </p>
         {% elsif page.date %}

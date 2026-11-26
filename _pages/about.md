@@ -10,11 +10,21 @@ redirect_from:
 
 Hello! I'm **Zhaofeng Luo (罗兆丰)**, a PhD student in the School of Computer Science at Carnegie Mellon University, advised by Prof. Minchen Li.
 
-I develop **robust and efficient physics-based simulation methods**, with a focus on **GPU computation, contact, and deformable materials**. My work connects numerical methods and interactive systems: from accelerating contact-rich simulation to modeling adhesive tape for robotic manipulation and elastoplastic materials for hands-on VR modeling.
+I develop **robust and efficient physics-based simulation methods**, with a focus on **GPU computation, contact, and deformable materials**. My work connects numerical methods with robot learning and interactive systems: from batched contact simulation to adhesive tape manipulation and hands-on VR modeling.
 
 [CV (PDF)]({{ '/files/CV.pdf' | relative_url }}) · [Publications]({{ '/publications/' | relative_url }}) · [GitHub](https://github.com/Roushelfy) · [Email](mailto:zhaofen2@andrew.cmu.edu)
 
 ## Selected Research
+
+<article class="research-feature research-feature--spotlight">
+  <div class="research-feature__text">
+    <p class="research-feature__meta">Research project · Manuscript in preparation</p>
+    <h3><a href="{{ '/portfolio/bipc/' | relative_url }}">BIPC: Batched Incremental Potential Contact for Robot Rollouts</a></h3>
+    <p>BIPC shares scene topology and sparse structures across GPU simulation environments while preserving independent convergence, line searches, collision decisions, and time advancement for each environment.</p>
+    <p>On one H100, BIPC reaches <strong>up to 36K strictly converged environment steps/s</strong> and <strong>4.9–10.0× throughput</strong> over a tuned multi-process CUDA-graph IPC baseline across three deformable simulation benchmarks.</p>
+    <p class="research-feature__links"><a href="{{ '/portfolio/bipc/' | relative_url }}">Project overview</a></p>
+  </div>
+</article>
 
 <article class="research-feature research-feature--spotlight">
   <div class="research-feature__text">
@@ -32,6 +42,7 @@ I develop **robust and efficient physics-based simulation methods**, with a focu
     <p class="research-feature__meta">SIGGRAPH 2026 · Conference Papers</p>
     <h3><a href="{{ '/portfolio/portfolio-8/' | relative_url }}">AGIPC: Adaptive In-Solve Algebraic Coarsening for GPU IPC</a></h3>
     <p>Adaptive coarsening inside the Newton solve reduces computational cost without remeshing, with GPU-parallel assembly and contact handling.</p>
+    <p>My contributions focused on method testing and performance optimization.</p>
     <p class="research-feature__links"><a href="{{ '/portfolio/portfolio-8/' | relative_url }}">Overview</a> · <a href="https://arxiv.org/abs/2605.04773">Paper</a></p>
   </div>
   <a class="research-feature__image" href="{{ '/portfolio/portfolio-8/' | relative_url }}"><img src="{{ '/images/agipc-teaser-1.jpg' | relative_url }}" alt="Simulation examples from AGIPC" loading="lazy"></a>
@@ -39,9 +50,10 @@ I develop **robust and efficient physics-based simulation methods**, with a focu
 
 <article class="research-feature">
   <div class="research-feature__text">
-    <p class="research-feature__meta">SIGGRAPH 2026 · ACM Transactions on Graphics</p>
+    <p class="research-feature__meta">ACM Transactions on Graphics, 2026 · Presented at SIGGRAPH 2026</p>
     <h3><a href="{{ '/portfolio/portfolio-4/' | relative_url }}">Penetration-Free Elastodynamics without Barriers</a></h3>
     <p>An augmented Lagrangian approach to contact-rich elastic simulation, addressing the conditioning and collision-detection challenges of barrier-based methods.</p>
+    <p><strong>2026 Langtangen Prize — co-recipient.</strong> My contributions focused on method testing and performance optimization.</p>
     <p class="research-feature__links"><a href="{{ '/portfolio/portfolio-4/' | relative_url }}">Overview</a> · <a href="https://simulation-intelligence.github.io/barrier-free/">Project</a> · <a href="https://arxiv.org/abs/2512.12151">Paper</a></p>
   </div>
   <a class="research-feature__image" href="{{ '/portfolio/portfolio-4/' | relative_url }}"><img src="{{ '/images/barrier_free_teaser.jpg' | relative_url }}" alt="Contact-rich deformable simulation from Barrier-Free Elastodynamics" loading="lazy"></a>
@@ -49,10 +61,11 @@ I develop **robust and efficient physics-based simulation methods**, with a focu
 
 <article class="research-feature">
   <div class="research-feature__text">
-    <p class="research-feature__meta">2026 · Preprint</p>
+    <p class="research-feature__meta">Computational Mechanics, 2026</p>
     <h3><a href="{{ '/portfolio/schwarz-mpm/' | relative_url }}">Overlapping Schwarz Space-Time Refinement for MPM</a></h3>
     <p>Local spatial refinement and temporal sub-cycling concentrate computation where deformation and contact require it, while preserving standard MPM discretizations within each subdomain.</p>
-    <p class="research-feature__links"><a href="{{ '/portfolio/schwarz-mpm/' | relative_url }}">Overview</a> · <a href="https://arxiv.org/abs/2605.09097">Paper</a></p>
+    <p>The elastic-inclusion benchmark shows <strong>4.3–9.1× speedups over uniform fine-grid MPM</strong> at the finest tested resolution with comparable stress error.</p>
+    <p class="research-feature__links"><a href="{{ '/portfolio/schwarz-mpm/' | relative_url }}">Overview</a> · <a href="https://doi.org/10.1007/s00466-026-02884-6">Published paper</a></p>
   </div>
 </article>
 
@@ -71,6 +84,10 @@ I develop **robust and efficient physics-based simulation methods**, with a focu
 - **[Libuipc]({{ '/portfolio/portfolio-3/' | relative_url }})** — contributions to a C++20 framework for GPU incremental potential contact and coupled rigid and deformable simulation. [Project](https://spirimirror.github.io/libuipc-web/)
 - **[GPU solid simulation tutorial]({{ '/portfolio/portfolio-7/' | relative_url }})** — tutorial code and course material for the open-source *Physics-based Simulation* book. [Code](https://github.com/phys-sim-book/solid-sim-tutorial-gpu) · [Chapter](https://phys-sim-book.github.io/lec4.6-gpu_accel.html)
 - **Teaching assistant, CMU 15-369/769** — *Numerical Methods: Foundations, ML, and Visual Computing*, Fall 2026. [Course](https://www.cs.cmu.edu/~15369-f26/)
+
+## Professional Service
+
+**Reviewer:** SIGGRAPH Asia 2025; SIGGRAPH 2026; Eurographics 2026 (Short Papers); Eurographics 2027 (Full Papers).
 
 ## Outside Research
 
