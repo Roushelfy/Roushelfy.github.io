@@ -28,7 +28,7 @@ redirect_from:
 <p class="home-news" data-reveal><a href="{{ '/awards/' | relative_url }}">2026 Langtangen Prize</a><span>Co-recipient for barrier-free elastodynamics</span></p>
 
 <section id="research" class="home-research" aria-labelledby="research-heading">
-  <div class="home-section-heading" data-reveal><h2 id="research-heading">Selected research</h2><span>Simulation &middot; Robotics &middot; Interaction</span></div>
+  <div class="home-section-heading" data-reveal><h2 id="research-heading">Selected research</h2><a href="{{ '/portfolio/' | relative_url }}">All research</a></div>
 
   <article class="home-project home-project-lead" aria-labelledby="bipc-title" data-reveal>
     <div>

@@ -1,14 +1,12 @@
 ---
 layout: archive
-title: "Portfolio"
+title: "Research"
 permalink: /portfolio/
-author_profile: true
+author_profile: false
+page_kind: research
+page_intro: "Projects in physics simulation, GPU computing, robotic manipulation, and interactive systems."
 ---
-
-{% include base_path %}
-
-
+<div class="project-list">
 {% assign projects = site.portfolio | sort: 'display_order' %}
-{% for post in projects %}
-  {% include archive-single.html %}
-{% endfor %}
+{% for post in projects %}{% include project-card.html %}{% endfor %}
+</div>

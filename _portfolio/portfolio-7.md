@@ -3,9 +3,13 @@ title: "Physics-based Simulation - GPU Acceleration Tutorial"
 excerpt: "Open-source tutorial and course material on GPU-accelerated solid simulation methods.<br/><img src='/images/publication_book.jpg'>"
 collection: portfolio
 display_order: 7
+short_title: "Physics-based Simulation"
+project_status: "Open online book · GPU tutorial"
+teaser: "/images/publication_book.jpg"
+teaser_width: 2726
+teaser_height: 955
+teaser_alt: "Physics-based Simulation open online book"
 ---
-
-## Physics-based Simulation - GPU Acceleration Tutorial
 
 **Book Website:** [https://phys-sim-book.github.io/](https://phys-sim-book.github.io/)
 

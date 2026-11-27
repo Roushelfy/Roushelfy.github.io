@@ -3,9 +3,13 @@ title: "Robust and Efficient Penetration-Free Elastodynamics without Barriers"
 excerpt: "An augmented Lagrangian approach to elastic contact simulation. ACM TOG, 2026; presented at SIGGRAPH 2026. Recipient of the 2026 Langtangen Prize.<br/><img src='/images/barrier_free_teaser.jpg'>"
 collection: portfolio
 display_order: 3
+short_title: "Barrier-free elastodynamics"
+project_status: "ACM TOG · SIGGRAPH 2026 · Langtangen Prize"
+teaser: "/images/barrier_free_teaser.jpg"
+teaser_width: 3918
+teaser_height: 936
+teaser_alt: "Contact-rich elastic simulation examples"
 ---
-
-## Robust and Efficient Penetration-Free Elastodynamics without Barriers
 
 **Publication:** ACM Transactions on Graphics, 2026 (presented at SIGGRAPH 2026)
 

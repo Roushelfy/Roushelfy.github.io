@@ -3,9 +3,13 @@ title: "AGIPC: Adaptive In-Solve Algebraic Coarsening for GPU IPC"
 excerpt: "A GPU-oriented method that dynamically reduces degrees of freedom within the Newton solve of implicit time integration, achieving up to 3x speedup over a state-of-the-art GPU IPC solver.<br/><img src='/images/agipc-teaser-1.jpg'>"
 collection: portfolio
 display_order: 2
+short_title: "AGIPC"
+project_status: "SIGGRAPH 2026 · Conference Papers"
+teaser: "/images/agipc-teaser-1.jpg"
+teaser_width: 2352
+teaser_height: 706
+teaser_alt: "Adaptive GPU contact simulation examples from AGIPC"
 ---
-
-## AGIPC: Adaptive In-Solve Algebraic Coarsening for GPU IPC
 
 **Publication:** ACM SIGGRAPH 2026 Conference Papers
 

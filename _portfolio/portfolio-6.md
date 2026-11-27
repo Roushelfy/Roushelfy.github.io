@@ -3,9 +3,9 @@ title: "A Self-Adaptive Retro-FSO Design for Air-to-Ground Communication"
 excerpt: "Novel free-space optical communication system for high-speed air-to-ground connectivity.<br/>"
 collection: portfolio
 display_order: 8
+short_title: "Retro-FSO"
+project_status: "ACM MobiCom 2023 · Demo"
 ---
-
-## A Self-Adaptive Retro-FSO Design for Air-to-Ground Communication
 
 **Publication:** ACM MobiCom '23 - Proceedings of the 29th Annual International Conference on Mobile Computing and Networking
 

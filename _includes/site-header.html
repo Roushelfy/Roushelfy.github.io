@@ -1,0 +1,13 @@
+<header class="home-header">
+  <div class="home-shell home-header-inner">
+    <a class="home-wordmark" href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Zhaofeng Luo</a>
+    <nav class="home-nav" aria-label="Main navigation">
+      {% for item in site.data.navigation.main %}
+        {% assign current_section = false %}
+        {% if page.url contains item.url %}{% assign current_section = true %}{% endif %}
+        {% if item.url == '/publications/' and page.collection == 'publications' %}{% assign current_section = true %}{% endif %}
+        <a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% elsif current_section %} aria-current="location"{% endif %}>{{ item.title }}</a>
+      {% endfor %}
+    </nav>
+  </div>
+</header>

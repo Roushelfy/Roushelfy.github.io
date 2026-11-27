@@ -4,6 +4,8 @@ excerpt: "Batched GPU contact simulation with shared topology and independent nu
 collection: portfolio
 permalink: /portfolio/bipc/
 display_order: 0
+short_title: "BIPC"
+project_status: "Research project · Manuscript in preparation"
 ---
 
 **Research project · Manuscript in preparation**

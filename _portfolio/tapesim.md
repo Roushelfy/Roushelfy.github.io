@@ -4,6 +4,13 @@ excerpt: "Adhesive tape dispensing with a reduced roll model, an advancing defor
 collection: portfolio
 permalink: /portfolio/tapesim/
 display_order: 1
+short_title: "TapeSim"
+project_status: "Preprint · 2026 · Sole first author"
+teaser: "/images/tapesim-packaging.png"
+teaser_width: 846
+teaser_height: 150
+teaser_crop: "tapesim"
+teaser_alt: "Five stages of simulated robotic box sealing"
 ---
 
 **Preprint.** [Paper (arXiv v2)](https://arxiv.org/abs/2609.28766v2)
@@ -29,7 +36,7 @@ At **32 turns**, clustering yields **3.2–3.4× mean physics-step speedups at a
 
 ### Teleoperated Box Sealing
 
-![Five stages of simulated teleoperated box sealing: close flaps, attach tape, dispense, cut, and press the seal]({{ '/images/tapesim-packaging.png' | relative_url }})
+<figure class="home-tapesim-media site-tapesim-figure"><div class="home-tapesim-viewport"><img src="{{ '/images/tapesim-packaging.png' | relative_url }}" alt="Five stages of simulated teleoperated box sealing" width="846" height="150" decoding="async"></div></figure>
 
 *A simulated teleoperated sequence combines attachment, dispensing, cutting, and sealing in one continuous workflow. Figure from the paper.*
 

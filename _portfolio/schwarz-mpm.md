@@ -4,6 +4,8 @@ excerpt: "A modular MPM framework for overlapping coarse and fine subdomains wit
 collection: portfolio
 permalink: /portfolio/schwarz-mpm/
 display_order: 4
+short_title: "Overlapping Schwarz MPM"
+project_status: "Computational Mechanics · 2026 · First author"
 ---
 
 **Computational Mechanics, 2026.** Published November 11, 2026. [Published paper](https://doi.org/10.1007/s00466-026-02884-6)

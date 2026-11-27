@@ -1,0 +1,22 @@
+<header class="site-page-header" data-reveal>
+  <p class="site-breadcrumb"><a href="{{ '/' | relative_url }}">Home</a>{% if page.collection == 'portfolio' %}<span aria-hidden="true">/</span><a href="{{ '/portfolio/' | relative_url }}">Research</a>{% elsif page.collection == 'publications' %}<span aria-hidden="true">/</span><a href="{{ '/publications/' | relative_url }}">Publications</a>{% elsif page.collection == 'teaching' %}<span aria-hidden="true">/</span><a href="{{ '/teaching/' | relative_url }}">Teaching</a>{% elsif page.collection == 'talks' %}<span aria-hidden="true">/</span><a href="{{ '/talks/' | relative_url }}">Talks</a>{% endif %}</p>
+  <h1 class="site-page-title"{% if page.collection %} itemprop="headline"{% endif %}>{{ page.title | markdownify | remove: '<p>' | remove: '</p>' }}</h1>
+  {% if page.page_intro %}<p class="site-page-intro">{{ page.page_intro }}</p>{% endif %}
+  {% if page.collection == 'publications' %}
+    {% assign publication_year = page.date | date: '%Y' %}
+    {% assign publication_year = page.publication_year | default: publication_year %}
+    <p class="site-page-meta">{% if page.publication_status %}{{ page.publication_status }} &middot; {{ publication_year }}{% elsif page.resource %}{{ page.venue }}{% else %}{{ page.venue }} &middot; {{ publication_year }}{% endif %}</p>
+    {% if page.recognition %}<p class="site-recognition">{{ page.recognition }}</p>{% endif %}
+    {% if page.paperurl or page.slidesurl %}<div class="site-actions">{% if page.paperurl %}<a class="site-button" href="{{ page.paperurl }}">{% if page.resource %}View resource{% else %}Paper{% endif %}</a>{% endif %}{% if page.slidesurl %}<a class="site-text-link" href="{{ page.slidesurl }}">Slides</a>{% endif %}</div>{% endif %}
+  {% elsif page.collection == 'portfolio' %}
+    {% if page.project_status %}<p class="site-page-meta">{{ page.project_status }}</p>{% endif %}
+  {% elsif page.collection == 'teaching' %}
+    <p class="site-page-meta">{{ page.type }} &middot; {{ page.venue }} &middot; {{ page.date | date: '%Y' }}</p>
+  {% elsif page.collection == 'talks' %}
+    <p class="site-page-meta">{{ page.date | date: '%B %-d, %Y' }}{% if page.venue %} &middot; {{ page.venue }}{% endif %}{% if page.location %} &middot; {{ page.location }}{% endif %}</p>
+  {% elsif page.modified %}
+    <p class="site-page-meta">Updated <time datetime="{{ page.modified | date_to_xmlschema }}">{{ page.modified | date: '%B %-d, %Y' }}</time></p>
+  {% elsif page.date %}
+    <p class="site-page-meta"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%B %-d, %Y' }}</time>{% if page.read_time %} &middot; {% include read-time.html %}{% endif %}</p>
+  {% endif %}
+</header>

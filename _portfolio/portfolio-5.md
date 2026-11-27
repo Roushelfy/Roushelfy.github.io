@@ -3,9 +3,13 @@ title: "VR-Doh: Hands-on 3D Modeling in Virtual Reality"
 excerpt: "An intuitive system for 3D object creation and manipulation in VR using Material Point Method for real-time elastoplastic simulation.<br/><img src='/images/VR-Doh-Teaser.jpg'>"
 collection: portfolio
 display_order: 5
+short_title: "VR-Doh"
+project_status: "ACM TOG · SIGGRAPH 2025 · Co-first author"
+teaser: "/images/VR-Doh-Teaser.jpg"
+teaser_width: 5096
+teaser_height: 2367
+teaser_alt: "Natural hand interaction and appearance-preserving 3D modeling in VR-Doh"
 ---
-
-## VR-Doh: Hands-on 3D Modeling in Virtual Reality
 
 **Project Website:** [https://simulation-intelligence.github.io/VR-Doh/](https://simulation-intelligence.github.io/VR-Doh/)
 

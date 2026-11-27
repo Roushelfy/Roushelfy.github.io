@@ -1,31 +1,20 @@
 ---
 layout: compress
 ---
-
 {% include base_path %}
-
 <!doctype html>
-<html lang="{{ site.locale | slice: 0,2 }}" class="no-js">
+<html lang="{{ site.locale | slice: 0,2 }}" class="no-js home-document site-document">
   <head>
     {% include head.html %}
     {% include head/custom.html %}
+    <meta name="color-scheme" content="light dark">
+    <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M%S' }}">
   </head>
-
-  <body>
-
-    {% include browser-upgrade.html %}
-    {% include masthead.html %}
-
-    {{ content }}
-
-    <div class="page__footer">
-      <footer>
-        {% include footer/custom.html %}
-        {% include footer.html %}
-      </footer>
-    </div>
-
+  <body class="home-page site-page{% if page.url == '/' %} is-home{% else %} is-inner{% endif %}">
+    <a class="home-skip" href="#main">Skip to content</a>
+    {% include site-header.html %}
+    <main id="main" class="home-shell"><div id="site-content">{{ content }}</div></main>
+    {% include site-footer.html %}
     {% include scripts.html %}
-
   </body>
 </html>

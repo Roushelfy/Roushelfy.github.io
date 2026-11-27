@@ -1,0 +1,67 @@
+{% assign publication = include.publication %}
+{% assign publication_year = publication.date | date: "%Y" %}
+{% assign publication_year = publication.publication_year | default: publication_year %}
+
+{% comment %}
+  Author lines remain in the source publication records. Their first paragraph
+  carries author order and contribution markers; the older MobiCom record has
+  its author line in the citation instead. Reuse those sources without showing
+  a second, repeated bibliographic citation on the list page.
+{% endcomment %}
+{% assign publication_authors = "" %}
+{% assign publication_body = publication.content | markdownify | strip %}
+{% assign publication_paragraphs = publication_body | split: "<p>" %}
+{% if publication_paragraphs.size > 1 %}
+  {% assign publication_authors = publication_paragraphs[1] | split: "</p>" | first %}
+{% elsif publication.citation %}
+  {% capture citation_year_separator %}. {{ publication_year }}.{% endcapture %}
+  {% if publication.citation contains citation_year_separator %}
+    {% assign publication_authors = publication.citation | split: citation_year_separator | first | escape %}
+  {% endif %}
+{% endif %}
+{% unless publication_authors contains "<strong>Zhaofeng Luo</strong>" %}
+  {% assign publication_authors = publication_authors | replace: "Zhaofeng Luo", "<strong>Zhaofeng Luo</strong>" %}
+{% endunless %}
+
+{% assign publication_doi_url = "" %}
+{% if publication.doi %}
+  {% if publication.doi contains "://" %}
+    {% assign publication_doi_url = publication.doi %}
+  {% else %}
+    {% assign publication_doi_url = publication.doi | prepend: "https://doi.org/" %}
+  {% endif %}
+{% endif %}
+
+<article class="publication-card">
+  <h3 class="publication-title"><a href="{{ publication.url | relative_url }}">{{ publication.title | escape }}</a></h3>
+  {% if publication_authors != empty %}
+    <p class="publication-authors">{{ publication_authors }}</p>
+  {% endif %}
+  <p class="publication-meta">
+    {% if publication.resource %}
+      {{ publication.venue | escape }}
+    {% elsif publication.publication_status %}
+      {{ publication.publication_status | escape }}, {{ publication_year }}
+    {% else %}
+      {{ publication.venue | escape }}, {{ publication_year }}
+    {% endif %}
+  </p>
+  {% if publication_authors contains "<sup>*</sup>" and publication_body contains "Equal contribution (co-first authors)" %}
+    <p class="publication-meta"><sup>*</sup> Equal contribution (co-first authors).</p>
+  {% endif %}
+  {% if publication.recognition %}
+    <p class="publication-meta"><strong>{{ publication.recognition | escape }}</strong></p>
+  {% endif %}
+  <div class="publication-links">
+    <a href="{{ publication.url | relative_url }}">Details</a>
+    {% if publication.paperurl %}
+      <a href="{{ publication.paperurl | escape }}">{% if publication.resource %}Resource{% elsif publication.paperurl contains "doi.org/" %}Published paper{% elsif publication.paperurl contains "arxiv.org/" %}arXiv{% elsif publication.paperurl contains "/doi/pdf/" %}Paper (PDF){% else %}Paper &amp; materials{% endif %}</a>
+    {% endif %}
+    {% if publication_doi_url != empty and publication_doi_url != publication.paperurl %}
+      <a href="{{ publication_doi_url | escape }}">DOI</a>
+    {% endif %}
+    {% if publication.slidesurl %}
+      <a href="{{ publication.slidesurl | escape }}">Slides</a>
+    {% endif %}
+  </div>
+</article>

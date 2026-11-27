@@ -1,0 +1,11 @@
+<article class="project-card{% if post.teaser_crop == 'tapesim' %} project-card--wide{% elsif post.teaser == nil %} project-card--text{% endif %}" aria-labelledby="project-{{ post.slug }}">
+  {% if post.teaser %}
+    <a class="project-media{% if post.teaser_crop == 'tapesim' %} home-media-link{% endif %}" href="{{ post.url | relative_url }}" aria-label="View {{ post.short_title | default: post.title | escape }}">
+      {% if post.teaser_crop == 'tapesim' %}<div class="home-tapesim-viewport"><img src="{{ post.teaser | relative_url }}" alt="{{ post.teaser_alt | escape }}" width="846" height="150" loading="lazy" decoding="async"></div>{% else %}<img src="{{ post.teaser | relative_url }}" alt="{{ post.teaser_alt | escape }}" width="{{ post.teaser_width }}" height="{{ post.teaser_height }}" loading="lazy" decoding="async">{% endif %}
+    </a>
+  {% endif %}
+  <div class="project-copy">
+    <div class="project-heading"><p class="project-meta">{{ post.project_status }}</p><h2 id="project-{{ post.slug }}"><a href="{{ post.url | relative_url }}">{{ post.short_title | default: post.title }}</a></h2>{% if post.short_title %}<p class="project-subtitle">{{ post.title }}</p>{% endif %}</div>
+    <div class="project-summary"><p>{{ post.excerpt | strip_html }}</p><a class="site-text-link" href="{{ post.url | relative_url }}">View project</a></div>
+  </div>
+</article>
