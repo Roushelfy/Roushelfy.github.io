@@ -34,10 +34,10 @@ redirect_from:
 <section class="cv-section" aria-labelledby="cv-selected-work">
   <h2 id="cv-selected-work">Selected Work</h2>
   <article class="cv-work">
-    <h3><a href="{{ '/portfolio/bipc/' | relative_url }}">BIPC</a></h3>
+    <h3><a href="{{ '/portfolio/bipc/' | relative_url }}">B-IPC</a></h3>
     <p>Batched GPU IPC with shared topology and independent numerical decisions per environment.</p>
     <p>Up to <strong>36K strictly converged environment steps/s on one H100</strong> and <strong>4.9–10.0× throughput</strong> over a tuned multi-process CUDA-graph IPC baseline across three benchmarks.</p>
-    <p>Manuscript in preparation.</p>
+    <p>First-author preprint, 2026. <a href="https://arxiv.org/abs/2611.39802">arXiv:2611.39802</a></p>
   </article>
   <article class="cv-work">
     <h3>TapeSim</h3>

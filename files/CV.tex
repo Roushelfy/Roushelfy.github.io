@@ -1,4 +1,4 @@
-% Zhaofeng Luo — public curriculum vitae, updated 2026-11-25.
+% Zhaofeng Luo — public curriculum vitae, updated 2026-12-01.
 % Build from the repository root: python3 scripts/build_cv.py
 \documentclass[10pt,letterpaper]{article}
 \usepackage[T1]{fontenc}
@@ -30,7 +30,7 @@
 \renewcommand{\headrulewidth}{0pt}
 \renewcommand{\footrulewidth}{0pt}
 \fancyfoot[L]{\footnotesize\color{muted}Zhaofeng Luo \enspace|\enspace Curriculum Vitae}
-\fancyfoot[C]{\footnotesize\color{muted}Updated Nov.\ 25, 2026}
+\fancyfoot[C]{\footnotesize\color{muted}Updated Dec.\ 1, 2026}
 \fancyfoot[R]{\footnotesize\color{muted}\thepage\ / 2}
 \newcommand{\me}{\textbf{Zhaofeng Luo}}
 \newcommand{\status}[1]{{\color{muted}#1}}
@@ -93,6 +93,10 @@ Research Scientist Intern\hfill\status{San Carlos, CA}
 
 \section{Preprints \& Manuscripts}
 \begin{enumerate}[resume]
+  \item \paper{https://arxiv.org/abs/2611.39802}{Sharing Structure, Not Decisions: Batched Incremental Potential Contact for Robot Rollouts}
+  \me, Xinyu Lu, Lalit Jayanti, Alexis Duburcq, Tsun-Hsuan Wang, Yi-Ling Qiao, Minchen Li.\par
+  \status{arXiv:2611.39802, 2026.}
+
   \item \textbf{TACT: Learning Proprioceptive Dexterity from Tactile Teachers}\par
   Ziyin Xiong, Kashu Yamazaki, Vinit Awale, Trinity Chung, \me, Katerina Fragkiadaki.\par
   \status{Manuscript, 2026.}
@@ -104,11 +108,11 @@ Research Scientist Intern\hfill\status{San Carlos, CA}
 
 \newpage
 \section{Selected Research}
-\project{BIPC: Batched Incremental Potential Contact for Robot Rollouts}{Research project}
+\project{B-IPC: Batched Incremental Potential Contact for Robot Rollouts}{First-author preprint}
 \begin{itemize}
   \item Developed a GPU-batched IPC simulator that shares scene topology and sparse structures while preserving independent convergence, line searches, collision decisions, and time advancement for each environment.
   \item Achieved up to \textbf{36K strictly converged environment steps/s on one H100}, with \textbf{4.9--10.0$\times$ throughput} over a tuned multi-process CUDA-graph IPC baseline across three deformable simulation benchmarks.
-  \item Trained a cloth-folding policy from scratch with PPO on one H100: \textbf{120/128 successful evaluation episodes after 15 hours} of training in a single run.
+  \item Cut median PPO training time to sustained 90\% cloth-fold success from 4.65 to 1.45 hours vs.\ CGQIPC (\textbf{3.2$\times$}; five seeds; both start with a pretrained arm controller).
 \end{itemize}
 
 \project{TapeSim: Adhesive Tape Simulation for Robotic Manipulation}{CMU / Genesis AI}

@@ -32,17 +32,17 @@ redirect_from:
 
   <article class="home-project home-project-lead" aria-labelledby="bipc-title" data-reveal>
     <div>
-      <p class="home-meta">Research project &middot; Manuscript in preparation</p>
-      <h3 id="bipc-title"><a href="{{ '/portfolio/bipc/' | relative_url }}">BIPC</a></h3>
+      <p class="home-meta">2026 &middot; Preprint &middot; First author</p>
+      <h3 id="bipc-title"><a href="{{ '/portfolio/bipc/' | relative_url }}">B-IPC</a></h3>
       <p class="home-project-subtitle">Batched Incremental Potential Contact for robot rollouts</p>
       <p class="home-project-description">GPU-batched contact simulation with shared scene structure and independent numerical decisions for each environment.</p>
-      <div class="home-links"><a href="{{ '/portfolio/bipc/' | relative_url }}">Project <span class="home-link-arrow" aria-hidden="true"></span></a></div>
+      <div class="home-links"><a href="{{ '/portfolio/bipc/' | relative_url }}">Project <span class="home-link-arrow" aria-hidden="true"></span></a><a href="https://arxiv.org/abs/2611.39802">Paper <span class="home-link-arrow" aria-hidden="true"></span></a></div>
     </div>
     <div class="home-lead-result">
       <p class="home-result">Up to 36K environment steps/s</p>
       <p>Strictly converged simulation on one H100.</p>
       <p><strong>4.9–10.0× throughput</strong> over a tuned multi-process CUDA-graph IPC baseline across three deformable simulation benchmarks.</p>
-      <details data-animated-details><summary><span class="home-chevron" aria-hidden="true"></span>View contribution</summary><div class="home-detail"><p>Shared topology and sparse structures preserve independent convergence, line searches, collision decisions, and time advancement per environment. In one from-scratch PPO cloth-folding run, a policy reached 120/128 successful evaluation episodes after 15 hours on one H100; this is separate from the strictly converged throughput benchmarks.</p></div></details>
+      <details data-animated-details><summary><span class="home-chevron" aria-hidden="true"></span>View contribution</summary><div class="home-detail"><p>Shared topology and sparse structures preserve independent convergence, line searches, collision decisions, and time advancement per environment. In a separate PPO cloth-folding benchmark with a pretrained arm controller, B-IPC reached sustained 90% success in 1.45 median hours versus 4.65 for CGQIPC (five seeds).</p></div></details>
     </div>
   </article>
 
